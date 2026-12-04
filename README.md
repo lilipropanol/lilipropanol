@@ -4,7 +4,7 @@ I'm **Lili**, a computer science student from Barcelona, now living in Dublin. I
 
 I spent last summer as a software engineering intern at [**@Bloomberg**](https://github.com/bloomberg), and next summer I'll be joining [**@Amazon**](https://github.com/amzn) as an SDE intern.
 
-I'm mainly fluent in C++ and Java, but picking up Python and JS along the way:)
+I'm mainly fluent in C++ and Java, but picking up Python and JS along the way :)
 
 I've been playing the piano for as long as I can remember, and in my free time I love crocheting and anything else art-related.
 I also love going to hackathons with my friends, and you can find everything we've built on my [Devpost](https://devpost.com/lili770) (and github!) <img src="nukoBigHeart.gif" width="22"/>
