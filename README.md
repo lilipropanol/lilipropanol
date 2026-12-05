@@ -1,4 +1,4 @@
-<img src="banner3.svg" width="100%"/>
+<!-- <img src="banner3.svg" width="100%"/> -->
 
 ### Hi there! <img src="nukoPeekWave.gif" width="28"/>
 
@@ -18,7 +18,8 @@ I also love going to hackathons with my friends, and you can find everything we'
 [<img alt="Devpost" src="https://img.shields.io/badge/Devpost-C8E6B8?style=for-the-badge&logo=devpost&logoColor=2F4A2A" />](https://devpost.com/lili770)
 
 </div>
-
+<!--
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:D7BAFF,25:BAE1FF,50:BAFFC9,75:FFDFBA,100:FFB3BA" />
 </p>
+-->
