@@ -1,4 +1,4 @@
-<img src="banner.svg" width="100%"/>
+<img src="banner2.svg" width="100%"/>
 
 ### Hi there! <img src="nukoPeekWave.gif" width="28"/>
 
