@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:FFB3BA,25:FFDFBA,50:FFFFBA,75:BAE1FF,100:D7BAFF&text=Liliana%20Berenguer%20Jin&fontColor=5A4A6B&fontSize=48&fontAlignY=38&animation=fadeIn" />
-</p>
+<img src="banner.svg" width="100%"/>
 
 ### Hi there! <img src="nukoPeekWave.gif" width="28"/>
 
