@@ -1,4 +1,4 @@
-<img src="banner2.svg" width="100%"/>
+<img src="banner3.svg" width="100%"/>
 
 ### Hi there! <img src="nukoPeekWave.gif" width="28"/>
 
@@ -9,7 +9,7 @@ I spent last summer as a software engineering intern at [**@Bloomberg**](https:/
 I'm mainly fluent in C++ and Java, but picking up Python and JS along the way :)
 
 I've been playing the piano for as long as I can remember, and in my free time I love crocheting and anything else art-related.
-I also love going to hackathons with my friends, and you can find everything we've built on my [Devpost](https://devpost.com/lili770) (and github!) <img src="nukoBigHeart.gif" width="22"/>
+I also love going to hackathons with my friends, and you can find everything we've built on my [Devpost](https://devpost.com/lili770) (and github!)
 <div align="center">
 
 #### Let's connect! <img src="discokitten.gif" width="40" align="center"/> <img src="discokitten.gif" width="40" align="center"/> <img src="discokitten.gif" width="40" align="center"/>
