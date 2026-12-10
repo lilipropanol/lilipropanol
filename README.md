@@ -12,7 +12,7 @@ I've been playing the piano for as long as I can remember, and in my free time I
 I also love going to hackathons with my friends, and you can find everything we've built on my [Devpost](https://devpost.com/lili770) (and github!)
 <div align="center">
 
-#### Let's connect! <img src="discokitten.gif" width="40" align="center"/> <img src="discokitten.gif" width="40" align="center"/> <img src="discokitten.gif" width="40" align="center"/>
+#### Let's connect! <img src="discokitten.gif" width="40" align="center"/>
 
 [<img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-F7C6D9?style=for-the-badge&logoColor=white" />](https://linkedin.com/in/l-berenguer)
 [<img alt="Devpost" src="https://img.shields.io/badge/Devpost-C8E6B8?style=for-the-badge&logo=devpost&logoColor=2F4A2A" />](https://devpost.com/lili770)
